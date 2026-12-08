@@ -28,7 +28,7 @@ dev = [
 module-name = "repayflow"
 
 [tool.ruff]
-line-length = 160
+line-length = 100
 
 [tool.ruff.lint]
 select = ["E","F","I","B","UP","SIM"]
@@ -36,3 +36,5 @@ select = ["E","F","I","B","UP","SIM"]
 [tool.mypy]
 strict = true
 
+[tool.pytest.ini_options]
+testpath = ["tests"]
